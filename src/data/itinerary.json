@@ -1,0 +1,164 @@
+[
+  {
+    "day": "Day 1",
+    "date": "Watrap to Thekkady",
+    "events": [
+      {
+        "id": "d1-1",
+        "start": "08:00",
+        "end": null,
+        "timeLabel": "08:00",
+        "title": "Depart from Watrap",
+        "description": "Trip begins from Watrap.",
+        "type": "travel",
+        "location": "Watrap"
+      },
+      {
+        "id": "d1-2",
+        "start": "09:30",
+        "end": "09:45",
+        "timeLabel": "09:30-09:45",
+        "title": "Break (buffer)",
+        "description": "Short break and flexibility buffer.",
+        "type": "buffer",
+        "location": "En route"
+      },
+      {
+        "id": "d1-3",
+        "start": "11:00",
+        "end": "11:30",
+        "timeLabel": "11:00-11:30",
+        "title": "Arrival buffer in Thekkady",
+        "description": "Arrival buffer before check-in.",
+        "type": "buffer",
+        "location": "Thekkady"
+      },
+      {
+        "id": "d1-4",
+        "start": "11:30",
+        "end": null,
+        "timeLabel": "11:30",
+        "title": "Check-in at hotel",
+        "description": "Hotel check-in and refresh.",
+        "type": "rest",
+        "location": "Thekkady"
+      },
+      {
+        "id": "d1-5",
+        "start": "12:30",
+        "end": "15:00",
+        "timeLabel": "12:30-03:00",
+        "title": "Rest",
+        "description": "Recovery and downtime.",
+        "type": "rest",
+        "location": "Hotel"
+      },
+      {
+        "id": "d1-6",
+        "start": "15:15",
+        "end": "16:00",
+        "timeLabel": "03:15-04:00",
+        "title": "Visit Rose Garden",
+        "description": "Explore Rose Garden Thekkady.",
+        "type": "sightseeing",
+        "location": "Rose Garden"
+      },
+      {
+        "id": "d1-7",
+        "start": "16:15",
+        "end": "17:45",
+        "timeLabel": "04:15-05:45",
+        "title": "Periyar Boating",
+        "description": "Boating at Periyar National Park area.",
+        "type": "sightseeing",
+        "location": "Periyar National Park"
+      },
+      {
+        "id": "d1-8",
+        "start": "19:00",
+        "end": "20:00",
+        "timeLabel": "07:00-08:00",
+        "title": "Kalaripayattu show",
+        "description": "Watch Kalaripayattu performance.",
+        "type": "sightseeing",
+        "location": "Kalaripayattu Naren"
+      },
+      {
+        "id": "d1-9",
+        "start": "20:30",
+        "end": null,
+        "timeLabel": "08:30",
+        "title": "Dinner",
+        "description": "Dinner and wind down.",
+        "type": "food",
+        "location": "Thekkady"
+      },
+      {
+        "id": "d1-10",
+        "start": "22:00",
+        "end": null,
+        "timeLabel": "10:00",
+        "title": "Sleep",
+        "description": "End of day rest.",
+        "type": "rest",
+        "location": "Hotel"
+      }
+    ]
+  },
+  {
+    "day": "Day 2",
+    "date": "Checkout Day",
+    "events": [
+      {
+        "id": "d2-1",
+        "start": "07:30",
+        "end": null,
+        "timeLabel": "07:30",
+        "title": "Wake up",
+        "description": "Morning wake up.",
+        "type": "rest",
+        "location": "Hotel"
+      },
+      {
+        "id": "d2-2",
+        "start": "08:30",
+        "end": null,
+        "timeLabel": "08:30",
+        "title": "Breakfast",
+        "description": "Breakfast before checkout prep.",
+        "type": "food",
+        "location": "Thekkady"
+      },
+      {
+        "id": "d2-3",
+        "start": "09:30",
+        "end": null,
+        "timeLabel": "09:30",
+        "title": "Light walk",
+        "description": "Short walk nearby.",
+        "type": "sightseeing",
+        "location": "Thekkady"
+      },
+      {
+        "id": "d2-4",
+        "start": "10:30",
+        "end": null,
+        "timeLabel": "10:30",
+        "title": "Pack",
+        "description": "Pack and prepare to leave.",
+        "type": "rest",
+        "location": "Hotel"
+      },
+      {
+        "id": "d2-5",
+        "start": "11:00",
+        "end": null,
+        "timeLabel": "11:00",
+        "title": "Checkout",
+        "description": "Complete hotel checkout.",
+        "type": "travel",
+        "location": "Hotel"
+      }
+    ]
+  }
+]
